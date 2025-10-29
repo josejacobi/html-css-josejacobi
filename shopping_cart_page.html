@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+    <meta name="description" content="Shopping cart page for the webshop Rainy Days">    
+    <title>Rainy Days - Shopping Cart</title>
+    <link rel="stylesheet" href="styles_for_shopping_cart.css" >
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap"
+      rel="stylesheet"
+    >
+    <link
+      href="https://fonts.googleapis.com/css?family=Averia+Serif+Libre&display=swap"
+      rel="stylesheet"
+    >
+  </head>
+  <body>
+    <header>
+      <ul>
+        <li><a href="index.html"><img src="Logos/RainyDays_Logo.png" alt="Rainy Days Logo"></a></li>
+        <li><input type="text" placeholder="Search for great jackets" ></li>
+        <li onclick="alert('Coming soon...')">
+          <img src="Iconos/Map_Location_Icon.svg" alt="Geo Location Icon" >
+          <div>
+            <p>My RaynyDays</p>
+            <p>Find your store</p>
+          </div>
+        </li>
+        <li onclick="alert('Coming soon...')">
+          <img src="Iconos/Login_Icon.svg" alt="Sign in" >
+          <div><p>Sign in</p></div>
+        </li>
+        <li>
+          <img src="Iconos/Cart_Icon.svg" alt="Cart Icon" >
+          <div>
+            <span>2</span>
+            <p>Cart</p>
+          </div>
+        </li>
+      </ul>
+      <input type="checkbox" name="menu-checkbox" id="menu-checkbox">
+      <label for="menu-checkbox"><img src="Iconos/burger-menu-16x16.png" alt="burger menu icon"> </label>      
+      <nav>
+        <ul>
+          <li><a href="catalog_page.html">Women</a></li>
+          <li><a href="catalog_page.html">Men</a></li>
+          <li><a href="catalog_page.html">Outlet</a></li>
+          <li><a href="catalog_page.html">Bestsellers</a></li>
+          <li><a href="catalog_page.html">Deals</a></li>
+          <li><a href="catalog_page.html">Info</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <!-- main page content -->
+
+      <div class="section">
+        <span>Save up to 20% now on all models from our outlet!</span>
+      </div>
+
+      <div class="section">
+        <div class="wrapper">
+          <div class="title">Your Shopping Cart</div>
+          <div class="card">
+            <img src="Imagenes/jacketimage_3.jpg" alt="jacket image" >
+            <div class="info">
+              <span class="price_style">249,99 €</span>
+              <span class="info_style">Columbia Spire Valley Hooded</span>
+              <span class="info_style">Windbreaker Men's</span>
+              <span class="info_style">Color: Black/ Shark</span>
+              <span class="info_style">Size: XL</span>
+              <span class="info_style"
+                ><img src="Iconos/minus_icon.svg" alt="minus icon" > 1
+                <img src="Iconos/plus_icon.svg" alt="plus icon">
+              </span>
+            </div>
+            <img src="Iconos/close_icon.svg" alt="close icon" >
+          </div>
+          <div class="card">
+            <img src="Imagenes/jacketimage_1.jpg" alt="jacket image">
+            <div class="info">
+              <span class="price_style">149,99 €</span>
+              <span class="info_style"
+                >Columbia Boulder Falls Jacket Men's</span
+              >
+              <span class="info_style">Color: Black</span>
+              <span class="info_style">Size: XL</span>
+              <span class="info_style"
+                ><img src="Iconos/minus_icon.svg" alt="minus icon"> 1
+                <img src="Iconos/plus_icon.svg" alt="plus icon">
+              </span>
+            </div>
+            <img src="Iconos/close_icon.svg" alt="close icon">
+          </div>
+
+          <div class="discountcode">
+            <div>Discount Code</div>
+            <div>Discount Code</div>
+            <div>Use</div>
+          </div>
+
+          <div class="checkout">
+            <div>Total sum:399,98 €</div>
+            <a href="payment_details_page.html">
+              <div>Proceed to checkout</div>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="you-may-also">You may also like</div>
+        <ul>
+          <li>
+            <a href="catalog_page.html">
+              <img src="Imagenes/Down_jackets.png" alt="You may also like down jackets">Down jackets
+            </a>
+          </li>
+          <li>
+            <a href="catalog_page.html">
+              <img src="Imagenes/Softshell_jackets.png" alt="You may also like softshell jackets">Softshell jackets
+            </a>
+          </li>
+          <li>
+            <a href="catalog_page.html">
+              <img src="Imagenes/Windbreakers_jackets.png" alt="You may also like windbreakers jackets">Windbreakers
+            </a>
+          </li>
+          <li>
+            <a href="catalog_page.html">
+              <img src="Imagenes/Insulated_jackets.png" alt="You may also like insulated jackets">Insulated jackets
+            </a>
+          </li>
+          <li>
+            <a href="catalog_page.html"><img src="Imagenes/Vests.png" alt="You may also like vests">Vests
+            </a>
+          </li>
+          <li>
+            <a href="catalog_page.html">
+              <img src="Imagenes/Puffy_jackets.png" alt="You may also like puffy jackets">Puffy jackets
+            </a>
+          </li>
+          <li>
+            <a href="catalog_page.html">
+              <img src="Imagenes/Coats.jpg" alt="You may also like coats">Coats
+            </a>
+          </li>
+        </ul>
+      </div>
+    </main>
+    <footer>
+      <div>
+        <img src="Logos/RainyDays_Logo.png" alt="Rainy Days Logo" >
+      </div>
+      <ul>
+        <li><a href="#">Terms and Conditions</a></li>
+        <li><a href="#">Cookies</a></li>
+        <li><a href="#">Find a Store</a></li>
+        <li><a href="#">All Clothing</a></li>
+        <li><a href="#">B2B Login</a></li>
+      </ul>
+      <div>
+        <ul>
+          <li>
+            <img src="Iconos/social-facebook.svg" alt="Facebook Icon">
+          </li>
+          <li>
+            <img src="Iconos/social-instagram.svg" alt="Instagram Icon">
+          </li>
+          <li>
+            <img src="Iconos/social-linkedin.svg" alt="Linkedin Icon">
+          </li>
+          <li>
+            <img src="Iconos/social-youtube.svg" alt="YouTube Icon">
+          </li>
+        </ul>
+        <ul>
+          <li>
+            <img src="Iconos/payment-klarna.svg" alt="Klarna Icon">
+          </li>
+          <li>
+            <img src="Iconos/payment-maestro.svg" alt="Maestro Icon">
+          </li>
+          <li>
+            <img src="Iconos/payment-visa.svg" alt="Visa Icon">
+          </li>
+          <li>
+            <img src="Iconos/payment-mastercard.svg" alt="Mastercard Icon">
+          </li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>
