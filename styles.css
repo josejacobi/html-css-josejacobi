@@ -476,7 +476,6 @@ body > header > ul > li:nth-child(5) > a > div > p{
 
 .section:nth-child(7) div a img,
 .section:first-of-type a img{
-    height: 100%; 
     width: 100%;
     object-fit: cover;
 }
@@ -560,5 +559,6 @@ nav{
     border-bottom: 2px solid #CACACA;
 }
    
+
 
 
