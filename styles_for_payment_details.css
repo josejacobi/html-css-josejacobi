@@ -488,7 +488,7 @@ label{
         grid-row: 19;    
     }
     body > main > .section > div > form > div:nth-child(14){
-        grid-row: 20; 
+        grid-row: 22; 
     }
 }
 
@@ -531,4 +531,5 @@ body > footer > div:nth-child(3) > ul:nth-child(2) > li:nth-child(4) > img{
 }
 a{
     text-decoration: none;
+
 }
